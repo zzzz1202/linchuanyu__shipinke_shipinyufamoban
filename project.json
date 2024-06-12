@@ -1,0 +1,15 @@
+{
+  "input": "src",
+  "main": "main",
+  "schema": {
+    "url": "https://cleword.cn/modelling/moonlight/schema"
+  },
+  "system": {
+    "name": "Moonlight",
+    "url": "https://cleword.cn/client/moonlight/#/system"
+  },
+  "version": "0.0.1",
+  "output": "out",
+  "name": "视频课_视频语法模板",
+  "description": ""
+}
